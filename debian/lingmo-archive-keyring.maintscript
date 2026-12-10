@@ -19,3 +19,5 @@ rm_conffile /etc/apt/trusted.gpg.d/lingmo-archive-bullseye-stable.gpg 2022.1~~
 rm_conffile /etc/apt/trusted.gpg.d/lingmo-archive-bookworm-stable.gpg 2023.4~~
 rm_conffile /etc/apt/trusted.gpg.d/lingmo-archive-bookworm-security-automatic.gpg 2023.4~~
 rm_conffile /etc/apt/trusted.gpg.d/lingmo-archive-bookworm-automatic.gpg 2023.4~~
+# Removed keys must not be installed as trusted keys any more
+rm_conffile /etc/apt/trusted.gpg.d/lingmo-archive-removed-keys.asc 2026.12.0~~
