@@ -76,6 +76,6 @@ install: build
 	cp keyrings/lingmo-archive-keyring.gpg $(DESTDIR)/usr/share/keyrings/
 	cp keyrings/lingmo-archive-removed-keys.gpg $(DESTDIR)/usr/share/keyrings/
 	install -d $(DESTDIR)/etc/apt/trusted.gpg.d/
-	cp $(shell find apt-trusted-asc/ -name '*.asc' -type f) $(DESTDIR)/etc/apt/trusted.gpg.d/
+	cp apt-trusted-asc/lingmo-archive-keyring.asc $(DESTDIR)/etc/apt/trusted.gpg.d/
 
 .PHONY: verify-indices verify-results clean build install
